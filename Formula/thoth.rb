@@ -5,9 +5,9 @@
 class Thoth < Formula
   desc "Thoth MCP governance runtime and headless control-plane CLI"
   homepage "https://github.com/atensecurity/thoth"
-  version "0.4.9"
-  url "https://github.com/atensecurity/thoth/releases/download/v0.4.9/thoth-macos-universal.tar.gz"
-  sha256 "c577349b141c391f07f31bd7daf0cafbcbe95ee3b3b7ab2d1a4ef32419193da7"
+  version "0.4.10"
+  url "https://github.com/atensecurity/thoth/releases/download/v0.4.10/thoth-macos-universal.tar.gz"
+  sha256 "f5f18415a9b1b748b6b9eef044deba67b54b094ea7aebad9b5cd89ea4fe31b15"
   depends_on :macos
 
   def install
